@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Screensaver com a palavra Windows/1.0.0": {
+        "runtime": {
+          "Screensaver com a palavra Windows.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Screensaver com a palavra Windows/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
